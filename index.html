@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>BudgetEase — Home</title>
+<style>
+  :root{
+    --bg:#f4f8f6; --card:#fff; --accent:#21a366; --accent-2:#62c792; --muted:#5b6770;
+    --radius:12px; --maxw:1000px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:#0f1724}
+  .navbar{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;background:var(--card);box-shadow:0 2px 8px rgba(15,23,42,0.06);position:sticky;top:0;z-index:10}
+  .brand{font-size:22px;font-weight:700;color:var(--accent)}
+  .nav-right a{margin-left:14px;text-decoration:none;color:var(--muted);font-weight:600}
+  .nav-right a.cta{background:var(--accent);color:#fff;padding:8px 14px;border-radius:10px}
+  .hero{display:flex;gap:30px;align-items:center;padding:56px 28px;max-width:var(--maxw);margin:28px auto}
+  .hero-left{flex:1}
+  .hero h1{margin:0;font-size:36px;color:#082018}
+  .hero p{color:var(--muted);margin-top:10px;line-height:1.6}
+  .btn{display:inline-block;margin-top:18px;padding:12px 18px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700}
+  .hero-ill{width:360px;flex:0 0 360px}
+  .card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 8px 24px rgba(11,92,85,0.04)}
+  .how{max-width:var(--maxw);margin:18px auto;padding:28px}
+  .how h2{margin:0 0 18px 0;color: #083323}
+  .features{display:flex;gap:16px;flex-wrap:wrap}
+  .feature{flex:1;min-width:220px;background:#fff;border-radius:10px;padding:16px;border:1px solid rgba(6,95,72,0.04)}
+  .feature h3{color:var(--accent);margin:0 0 8px 0}
+  .footer{max-width:var(--maxw);margin:30px auto;text-align:center;color:var(--muted);padding:20px}
+  /* small */
+  @media(max-width:880px){
+    .hero{flex-direction:column;align-items:flex-start}
+    .hero-ill{width:100%;flex:auto}
+  }
+</style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="brand">BudgetEase</div>
+  <div class="nav-right">
+    <a href="login.html">Login</a>
+    <a href="signup.html" class="cta">Sign Up</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-left">
+      <h1>Take control of your money — simple, fast, and secure</h1>
+      <p>BudgetEase helps you create envelopes (categories), track expenses, and stay on budget. No complex setup — just sign up and start budgeting.</p>
+      <a class="btn" href="signup.html">Start Budgeting</a>
+      <div style="margin-top:16px;color:var(--muted);font-size:14px">
+        <strong>Quick:</strong> Sign up with a username & password — nothing else required. Demo data is stored locally.
+      </div>
+    </div>
+    <div class="hero-ill card">
+      <img alt="illustration" src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=8d1f7b6fa2a57f6c6f1b0741230a1c3b" style="width:100%;border-radius:10px;display:block">
+    </div>
+  </section>
+
+  <section class="how card" style="margin-top:10px">
+    <h2>How it works</h2>
+    <p style="color:var(--muted);">BudgetEase follows the simple, proven pattern most personal finance apps use (Style A): clear categories, quick transaction entry, and an easy budget vs spent view. Below are the core ideas we follow.</p>
+
+    <div class="features" style="margin-top:16px">
+      <div class="feature">
+        <h3>Core transaction data</h3>
+        <ul style="margin:8px 0 0 18px;color:var(--muted)">
+          <li><strong>Date</strong> — when the expense happened</li>
+          <li><strong>Amount</strong> — exact money value</li>
+          <li><strong>Category</strong> — groceries, bills, travel, etc.</li>
+          <li><strong>Description</strong> — short note or merchant</li>
+          <li><strong>Payment method</strong> — cash/card (optional)</li>
+        </ul>
+      </div>
+
+      <div class="feature">
+        <h3>Budgeting with envelopes</h3>
+        <p style="color:var(--muted)">Create envelopes (categories) and allocate a total amount. Add expenses to categories and watch the remaining amount decrease — the app prevents overspend and negative balances.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Reports & insights</h3>
+        <p style="color:var(--muted)">Simple charts and category breakdowns help you understand where your money goes. Export or screenshot reports for review.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:var(--maxw);margin:22px auto;padding:0 18px">
+    <div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+      <div>
+        <strong style="font-size:18px">Ready to try?</strong>
+        <div style="color:var(--muted)">Sign up in seconds and create your first budget envelope.</div>
+      </div>
+      <div>
+        <a class="btn" href="signup.html" style="background:var(--accent-2)">Create first envelope</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer">© 2025 BudgetEase — Simple personal expense tracking. Data stored locally in your browser (demo).</div>
+</main>
+
+</body>
+</html>
